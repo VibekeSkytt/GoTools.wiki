@@ -1,7 +1,7 @@
 Example programs related to lrsplines2D
-:::
 
-refine_lrsurf.C](refine__lrsurf_8_c.html){.el}
+
+[refine_lrsurf.C](refine__lrsurf_8_c.html){.el}
 
 This program demonstrates definition of an LR spline surface from a
 tensor-product spline surface and how to refine this surface with
