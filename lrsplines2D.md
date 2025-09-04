@@ -42,33 +42,29 @@ starting from a tensor-product mesh. LR spline surfaces are
 algorithmically defined throughout the refinement process of the mesh.
 An LR spline surface is defined as
 
-\\\[ F(u,v) = \\sum \_{i=1}\^L P_i s_i R\_{i, p_1, p_2} (u,v) \\\]
+$F(u,v) = \sum _{i=1}^L P_i s_i R_{i, p_1, p_2} (u,v)$
 
-where P~i~, i=1, \... ,L are the surface coefficients, and s~i~ are
+where $P_i$, $i=1, \... ,L$ are the surface coefficients, and $s_i$ are
 scaling factors introduced to ensure partition of unity of the resulting
 collection of tensor product B-splines. The tensor product B-splines
-R~i~,p~1~,p~2~ are of bi-degree (p~1~,p~2~) defined on knot vectors of
-lengths p~1~ + 2 and p~2~ + 2 on the parametric domain in the \[u\] and
-\[v\] directions respectively.
+$R_{i,p_1,p_2}$ are of bi-degree $(p_1,p_2)$ defined on knot vectors of
+lengths $p_1 + 2$ and $p_2 + 2$ on the parametric domain in the $u$ and
+$v$ directions respectively.
 
-::: image
-![](mesh.PNG){width="600px"}
+![](images/mesh.PNG)
 
-::: caption
+
 LR-mesh. The support of one tensor product B-spline visualized as a red
 pattern. Initial knotlines are shown as black lines, the inserted
 knotline segments are blue.
-:::
-:::
 
 An LR-mesh corresponding to an LR spline surface of bidegree two is
 shown in the figure above. The mesh lines of the initial tensor-product
-surface are drawn in black. The corresponding knots are: \[u~1~, u~1~,
-u~1~, u~2~, u~4~, u~6~, u~7~, u~7~,u~7~\] in the first parameter
-direction and \[v~1~, v~1~, v~1~, v~3~, v~5~, v~6~, 4~6~, v~6~\] in the
+surface are drawn in black. The corresponding knots are: $u_1, u_1, u_1, u_2, u_4, u_6, u_7, u_7, u_7$ in the first parameter
+direction and $v_1, v_1, v_1, v_3, v_5, v_6, v_6, v_6$ in the
 second direction. The LR-mesh is constructed by first inserting knots at
-v~2~ and v~4~ covering parts of the parameter domain in the second
-parameter direction follwed by knots at u~3~ and u~5~. Note that a new
+$v_2$ and $v_4$ covering parts of the parameter domain in the second
+parameter direction follwed by knots at $u_3$ and $u_5$. Note that a new
 knot line must cover the support of at least one B-spline in the current
 surface. The parameter patches limited by knot lines are denoted
 elements, [Go::Element2D](class_go_1_1_element2_d.html){.el}, and serve
