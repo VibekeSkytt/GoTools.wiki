@@ -44,7 +44,7 @@ An LR spline surface is defined as
 
 $$F(u,v) = \sum _{i=1}\^L P_i s_i R_{i, p_1, p_2} (u,v) $$
 
-where P~i~, i=1, \... ,L are the surface coefficients, and s~i~ are
+where $P_i$, $i=1, \... ,L$ are the surface coefficients, and s~i~ are
 scaling factors introduced to ensure partition of unity of the resulting
 collection of tensor product B-splines. The tensor product B-splines
 R~i~,p~1~,p~2~ are of bi-degree (p~1~,p~2~) defined on knot vectors of
