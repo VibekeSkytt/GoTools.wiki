@@ -51,8 +51,7 @@ R~i~,p~1~,p~2~ are of bi-degree (p~1~,p~2~) defined on knot vectors of
 lengths p~1~ + 2 and p~2~ + 2 on the parametric domain in the \[u\] and
 \[v\] directions respectively.
 
-::: image
-![](mesh.PNG){width="600px"}
+![](images/mesh.PNG)
 
 ::: caption
 LR-mesh. The support of one tensor product B-spline visualized as a red
