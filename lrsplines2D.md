@@ -42,12 +42,12 @@ starting from a tensor-product mesh. LR spline surfaces are
 algorithmically defined throughout the refinement process of the mesh.
 An LR spline surface is defined as
 
-$F(u,v) = \sum _{i=1}\^L P_i s_i R_{i, p_1, p_2} (u,v) $
+$F(u,v) = \sum _{i=1}\^L P_i s_i R_{i, p_1, p_2} (u,v)$
 
 where $P_i$, $i=1, \... ,L$ are the surface coefficients, and $s_i$ are
 scaling factors introduced to ensure partition of unity of the resulting
 collection of tensor product B-splines. The tensor product B-splines
-$R_{i,p_1,p_2$ are of bi-degree $(p_1,p_2)$ defined on knot vectors of
+$R_{i,p_1,p_2}$ are of bi-degree $(p_1,p_2)$ defined on knot vectors of
 lengths $p_1 + 2$ and $p_2 + 2$ on the parametric domain in the $u$ and
 $v$ directions respectively.
 
