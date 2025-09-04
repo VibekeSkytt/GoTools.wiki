@@ -53,12 +53,10 @@ lengths p~1~ + 2 and p~2~ + 2 on the parametric domain in the \[u\] and
 
 ![](images/mesh.PNG)
 
-::: caption
+
 LR-mesh. The support of one tensor product B-spline visualized as a red
 pattern. Initial knotlines are shown as black lines, the inserted
 knotline segments are blue.
-:::
-:::
 
 An LR-mesh corresponding to an LR spline surface of bidegree two is
 shown in the figure above. The mesh lines of the initial tensor-product
