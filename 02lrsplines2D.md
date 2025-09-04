@@ -7,7 +7,7 @@ This module depends on the following GoTools modules:
 -   SISL (SINTEF)
 
 Example programs corresponding to this module are listed in
-[examples_lrsplines2D](examples__l_r_splines2_d)
+[examples_lrsplines_2d](03examples_lrsplines_2d)
 
 # The problem with tensor-product grids
 
