@@ -60,12 +60,12 @@ knotline segments are blue.
 
 An LR-mesh corresponding to an LR spline surface of bidegree two is
 shown in the figure above. The mesh lines of the initial tensor-product
-surface are drawn in black. The corresponding knots are: \[u~1~, u~1~,
-u~1~, u~2~, u~4~, u~6~, u~7~, u~7~,u~7~\] in the first parameter
-direction and \[v~1~, v~1~, v~1~, v~3~, v~5~, v~6~, 4~6~, v~6~\] in the
+surface are drawn in black. The corresponding knots are: $u_1, u_1,
+u_1, u_2, u_4, u_6, u_7, u_7,u_7$ in the first parameter
+direction and $v_1, v_1, v_1, v_3, v_5, v_6, 4_6, v_6$ in the
 second direction. The LR-mesh is constructed by first inserting knots at
-v~2~ and v~4~ covering parts of the parameter domain in the second
-parameter direction follwed by knots at u~3~ and u~5~. Note that a new
+$v_2$ and $v_4$ covering parts of the parameter domain in the second
+parameter direction follwed by knots at $u_3$ and $u_5$. Note that a new
 knot line must cover the support of at least one B-spline in the current
 surface. The parameter patches limited by knot lines are denoted
 elements, [Go::Element2D](class_go_1_1_element2_d.html){.el}, and serve
