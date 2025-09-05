@@ -35,8 +35,7 @@ starting from a tensor-product mesh. LR spline volume are
 algorithmically defined throughout the refinement process of the mesh.
 An LR spline volume is defined as
 
-\\\[ F(u,v,w) = \\sum \_{i=1}\^L P_i s_i R\_{i, p_1, p_2, p_3} (u,v,w)
-\\\]
+$$ F(u,v,w) = \sum_{i=1}^L P_i s_i R_{i, p_1, p_2, p_3} (u,v,w) $$
 
 where $P_i, i=1, \... ,L$ are the surface coefficients, and $s_i$ are
 scaling factors introduced to ensure partition of unity of the resulting
