@@ -46,9 +46,7 @@ domain in the $u$, $v$ and $w$ directions respectively.
 
 ![](images/vol_mesh.png)
 
--LR-mesh corresponding to volume. The mesh is shown before and after
-insertion of one mesh rectangle in the second parameter direction. The
-mesh is visualized by the mid point and corner curves of the elements-
+-LR-mesh corresponding to volume. The mesh is shown before and after insertion of one mesh rectangle in the second parameter direction. The mesh is visualized by the mid point and corner curves of the elements-
 
 A trivariate mesh corresponding to an LR volume of degree two is shown
 in the figure above. The first picture shows the mesh of a
