@@ -8,7 +8,7 @@ This program demonstrates definition of an LR spline surface from a
 tensor-product spline surface and how to refine this surface with
 specified knot line segments.
 
-# Example `revaluateLRSurface.C`
+# Example `evaluateLRSurface.C`
 This program demonstrates the various evaluation possibilities for an LR
 spline surface.
 
