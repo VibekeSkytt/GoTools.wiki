@@ -9,7 +9,7 @@ This module depends on the following GoTools modules:
 Example programs corresponding to this module are listed in
 [[lrsplines2D examples|lrsplines2D examples]]
 
-# The problem with tensor-product grids
+# `The problem with tensor-product grids`
 
 The simplest way to generate parametric surface patches is by applying
 the tensor-product construction to univariate parametric space curves.
@@ -26,7 +26,7 @@ refining across the entire domain. Hence, in practice, it becomes
 unfeasible to add sufficient detail to the model where it is needed
 most.
 
-# LR B-splines and LR spline surfaces
+# `LR B-splines and LR spline surfaces`
 
 Locally Refined B-splines (LR B-splines) aim to solve this problem by
 providing a mathematical framework, generalizing the tensor-product
@@ -34,9 +34,9 @@ construction, for refining the model locally. This framework extends to
 any dimension.
 
 An LR spline surface,
-[Go::LRSplineSurface](class_go_1_1_l_r_spline_surface.html){.el}, is a
+`LRSplineSurface`, is a
 piecewise polynomial or piecewise rational polynomial surface defined on
-an LR-mesh, [Go::Mesh2D](class_go_1_1_mesh2_d.html){.el}. An LR-mesh is
+an LR-mesh, `Mesh2D`. An LR-mesh is
 a locally refined mesh made by applying a sequence of refinements
 starting from a tensor-product mesh. LR spline surfaces are
 algorithmically defined throughout the refinement process of the mesh.
@@ -67,16 +67,16 @@ $v_2$ and $v_4$ covering parts of the parameter domain in the second
 parameter direction follwed by knots at $u_3$ and $u_5$. Note that a new
 knot line must cover the support of at least one B-spline in the current
 surface. The parameter patches limited by knot lines are denoted
-elements, [Go::Element2D](class_go_1_1_element2_d.html){.el}, and serve
+elements, `Element2D`, and serve
 a role in manouvring in the parameter domain of the surface. In
 approximation context (link to page) the elements contain data points.
 The initial B-spline surface has 30 basis functions (B-splines) while
 the constructed LR spline surface has 42 B-splines,
-[Go::LRSpline2D](){.el}. Some lines of the LR-mesh intersecting the
+`LRSpline2D`. Some lines of the LR-mesh intersecting the
 support of such B-spline do not correspond to knotlines of its knot mesh
 as they do not traverse the support completely. The refinement process
 is performed in the example
-[refine_lrsurf.C](refine_lrsurf-example.html){.el} .
+`refine_lrsurf.C`.
 
 The procedure applied is the following:
 
@@ -101,7 +101,7 @@ The procedure applied is the following:
 If more than one new knotline segment is defined simultaneously, the
 refinement process is applied one segment at the time. Some details on
 how to choose new knot line segments can be found in
-[lrsplines2d_refine](lrsplines2d_refine.html){.el} .
+the example `lrsplines2d_refine`.
 
 LR spline surface possess most of the nice properties of spline
 surfaces, such as:
@@ -113,15 +113,14 @@ surfaces, such as:
 However, depending on the refinement strategy, linear dependence
 situations may occur. A case where such situations are identified and
 resolves is explained in the example
-[identify_and_resolve_linear_dependence.C](identify_and_resolve_linear_dependence-example.html){.el}
-.
+`identify_and_resolve_linear_dependence`.
 
-# Classes involved in representing an LR spline surface
+# `Classes involved in representing an LR spline surface`
 
-## Mesh2D
+## `Mesh2D`
 
 The LR-mesh is represented in
-[Go::Mesh2D](class_go_1_1_mesh2_d.html){.el}. It contains information
+`Mesh2D`. It contains information
 about knot values in the two parameter directions and segments for each
 knot value. The latter has a compact encoding where a knot line segment
 is represented by the index of the start knot and the knot multiplicity.
@@ -136,18 +135,18 @@ knots (getKnots), parameter domain (minParam, maxParam). Also mesh
 rectangle information such as knot multiplicity and active and not
 active knot line segments, is available.
 
-## BSplineUniLR
+## `BSplineUniLR`
 
-[Go::BSplineUniLR](class_go_1_1_b_spline_uni_l_r.html){.el} represents a
+`BSplineUniLR` represents a
 univariate B-spline by storing indices to the corresponding knot vector
 in Mesh2D to the active knots of the current B-splines. Properties like
 degree, knot values and parameter interval are deduced. Information
 about a possible overlap between two univariate B-splines and the
 Greville parameter of this B-splines is available.
 
-## LRBSpline2D
+## `LRBSpline2D`
 
-A [Go::LRBSpline2D](class_go_1_1_l_r_b_spline2_d.html){.el} is
+A `LRBSpline2D` is
 constructed as a tensor product between two univariate B-splines
 (BSplineUniLR), but contains in addition the corresponding coefficient,
 the scaling factor and a possible rational weight. The class contains
@@ -159,11 +158,11 @@ associated knot vector and degree. The elements in the support are
 avaiable and the support limits can be requested. The associated mesh is
 also available.
 
-## Element2D
+## `Element2D`
 
 An element represents the domain of one polynomial patch in the LR
 spline surface. It is limited by active knot line segments in both
-parameter direction. [Go::Element2D](class_go_1_1_element2_d.html){.el}
+parameter direction. `Element2D`
 contains information about the limits of this domain, the B-splines
 overlapping it and, in approximation context, data points associated to
 this domain. Element2D provides access to information about the domain
@@ -172,10 +171,10 @@ example program\
 [nvestigate_Element2D](investigate__element2_d-example.html){.el} shows
 how to obtain information related to the elements.
 
-## LRSplineSurface
+## `LRSplineSurface`
 
-[Go::LRSplineSurface](class_go_1_1_l_r_spline_surface.html){.el}
-inherites [Go::ParamSurface](){.el} and thus the functionality defined
+`LRSplineSurface`
+inherites `ParamSurface` and thus the functionality defined
 there. Some functionalities are not implemented, e.g. area.
 
 LRSplineSurface is the owner of all information required to represent
@@ -194,109 +193,93 @@ connecting the elements with a tensor-product grid. Connecting a
 parameter pair to an element is the most time consuming part of the
 evaluation, and the grid ensures a rapid recognition. Evaluation is
 demonstrated in the example
-[evaluateLRSurface](evaluate_l_r_surface_8_c.html){.el} . See also
-[investigate_LRSplineSurface](investigate___l_r_spline_surface_8_c.html){.el}
+`evaluateLRSurface`. See also the example
+`investigate_LRSplineSurface`
 for more functionality.
 
 The LRSplineSurface is constructed through refinement given a
 tensor-product grid as input. The constructor can receive a spline
-surface, [Go::SplineSurface](){.el}, or the information defining the
+surface, `SplineSurface`, or the information defining the
 grid as input. Refinement is triggered by LRSplineSurface, but performed
-in [Go::LRSplineUtils](namespace_go_1_1_l_r_spline_utils.html){.el}.
+in `LRSplineUtils`.
 Given an element or a B-spline selected for refinement, a knot line
 segment that complies to the requirements, see
 [LR](lrsplines2d.html#LR){.el}, must be specified. Several options
-exists and are explained in some detail in
-[lrsplines2d_refine](lrsplines2d_refine.html){.el} .
+exists and are explained in some detail in the example
+`lrsplines2d_refine`.
 
-# Other classes, definitions and namespaces
+# `Other classes, definitions and namespaces`
 
 -   **BSplineUniUtils** Utility functionality for keeping track of
     univariate B-splines. The univariate B-splines are stored as vector
     in LRSplineSurface and these vectors need to be kept updated during
     refine operations.
--   **Direction2D** Specifies the parameter direction of a surface, see
-    [Go::Direction2D](namespace_go.html#a821a750d4a6740898072cf759246eb87){.el}
+-   **Direction2D** Specifies the parameter direction of a surface.
 -   **LinDepUtils** The peeling algorithm, one step in identifiying
-    linear dependencies, see
-    [Go::LinDepUtils](namespace_go_1_1_lin_dep_utils.html){.el}
--   **[LogLikelyhood](namespace_log_likelyhood.html){.el}** A
+    linear dependencies.
+-   **LogLikelyhood** A
     statistical critierion for goodness of fit. Related to scattered
     data approximation.
 -   **LRApproxApp** Functionality related to the approximation of a
     point cloud by an LR spline surface: specific interfaces to the
-    approximation and computation of accuracy, see
-    [Go::LRApproxApp](namespace_go_1_1_l_r_approx_app.html){.el} and
-    example
-    [comparePointsLRSurf3D](compare_points_l_r_surf3_d_8_c.html){.el}
+    approximation and computation of accuracy
 -   **LRBSpline2Dutils** LRBSpline2D related functionality used in
     refinement.
 -   **LRFeatureUtils** Given a current LR spline surface with an
     associated point cloud, compute feature output in a grid. Called
     from LRSurfApprox to visualize certain aspects of the approximation,
-    see the help documentation in
-    [PointCloud2LR.C](_point_cloud2_l_r_8_c.html){.el}
+    help documentation are available from the app
+    `PointCloud2LR.C`.
 -   **LRMinMax** Computes extrema of LR spline function. The
-    functionality requires associated contour curves as input, see
-    [Go::LRMinMax](namespace_go_1_1_l_r_min_max.html){.el}
+    functionality requires associated contour curves as input.
 -   **LRSplineEvalGrid** Grid evaluation of the elements of an LR spline
-    surface,
-    [Go::LRSplineEvalGrid](class_go_1_1_l_r_spline_eval_grid.html){.el}
+    surface.
 -   **LRSplineMBA** Called from LRSurfApprox. The name space provides
     functionality to update an LR spline surface using an adaptation to
     the local approximation method multi resolution B-spline
-    approximation, see
-    [Go::LRSplineMBA](namespace_go_1_1_l_r_spline_m_b_a.html){.el}
+    approximation.
 -   **LRSplineUtils** Utilities, mostly related to refinement of an LR
     spline surface, but the namespace contains also some more
-    functionality, see
-    [Go::LRSplineUtils](namespace_go_1_1_l_r_spline_utils.html){.el}
+    functionality.
 -   **LRSurfApprox** Approximate a scattered data point cloud by a 1D or
     3D LR spline surface. In the latter case, the point cloud must be
     parameterized. A large collection of parameters can be used to guide
     the approximation. A short explanation can be found in the help text
     to the application
-    [PointCloud2LR.C](_point_cloud2_l_r_8_c.html){.el} , which provides
-    an interface to the functionality. See also
-    [Go::LRSurfApprox](class_go_1_1_l_r_surf_approx.html){.el} and the
+    `PointCloud2LR.C`, which provides
+    an interface to the functionality. See also the
     example programs
-    [approximateWithLRFunc.C](approximate_with_l_r_func-example.html){.el}
+    `approximateWithLRFunc.C`
     and
-    [approximateParPointsWithLRSurf.C](approximate_par_points_with_l_r_surf-example.html){.el}
-    . A simplified interface can be found in
-    [Go::LRApproxApp](namespace_go_1_1_l_r_approx_app.html){.el}.
+    `approximateParPointsWithLRSurf.C`.
+    A simplified interface can be found in `LRApproxApp`.
 -   **LRSurfSmoothLS** Least squares approximation with a smoothing
     term. Called from LRSurfApprox. This approximation approach is
     combined with multi resolution B-spline approximation (MBA) to
     compute the approximating surface. Least squares approximation is
     typically used in the start of the process, then the process
-    continues with MBA,
-    [Go::LRSurfSmoothLS](class_go_1_1_l_r_surf_smooth_l_s.html){.el}
+    continues with MBA.
 -   **LRSurfStitch** Modifies a collection of bivariate LR spline
     functions organized in a regular pattern to obtain C^0^ or C^1^
     continuity between adjacent functions. The process involves an
-    increase in data size of the functions. See
-    [Go::LRSurfStitch](class_go_1_1_l_r_surf_stitch.html){.el}
+    increase in data size of the functions. 
 -   **LRTraceIsocontours** Compute the level-set curves of an LR spline
     function. The function is used to compute contour curves and the use
     is illustrated in the app
-    [isoContours.C](iso_contours_8_c.html){.el} and the example
-    [isoContoursLRFunc.C](iso_contours_l_r_func-example.html){.el} , see
-    also
-    [Go::LRTraceIsocontours](namespace_go.html#a90c55c8f56bb7fd4df966dd1e4856ec2){.el}
+    `isoContours.C` and the example
+    `isoContoursLRFunc.C`
 -   **SSurfTraceIsocontours** Used by LRTraceIsocontours.
 -   **TraceContoursTypedefs** Typedefs and tempate functionality used by
     LRTraceIsocontours.
 -   **Mesh2DUtils** Utility functionality for manouvring in an LR mesh.
--   **MeshLR** Base class for Mesh2D and [Go::Mesh3D](){.el} in
+-   **MeshLR** Base class for `Mesh2D` and `Mesh3D` in
     lrsplines3D.
 -   **TrimSurface** Create bounded surface from an LR B-spline function
     and associated point cloud to make the function domain correspond to
-    the domain of the point cloud represented by its x- and y-values,
-    see [Go::TrimSurface](namespace_go_1_1_trim_surface.html){.el}
+    the domain of the point cloud represented by its x- and y-values.
 -   **LRSplinePlotUtils and LRSplinePlotUtils2** Debug functionality
 
-# Sources
+# `Sources`
 
 ``` fragment
 T. Dokken, T. Lyche, K.F. Pettersen. Polynomial splines over locally refined box-partitions, Computer Aided Geometric Design, Volume 30, Issue 3, March 2013, Pages 331--356
