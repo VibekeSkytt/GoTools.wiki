@@ -6,4 +6,4 @@
 * [[compositemodel|Module-CompositeModel]]
   * [[reverse engineering|reverse engineering]]
 * [[lrsplines2D|lrsplines2D]]
-  * [Examples lrsplines2D|](03examples_lrsplines_2d)
+  * [[examples lrsplines2D|examples lrsplines2D]]
