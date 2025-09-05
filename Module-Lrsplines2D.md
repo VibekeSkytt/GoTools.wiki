@@ -42,7 +42,7 @@ starting from a tensor-product mesh. LR spline surfaces are
 algorithmically defined throughout the refinement process of the mesh.
 An LR spline surface is defined as
 
-$F(u,v) = \sum _{i=1}^L P_i s_i R_{i, p_1, p_2} (u,v)$
+$$ F(u,v) = \sum_{i=1}^L P_i s_i R_{i, p_1, p_2} (u,v) $$
 
 where $P_i$, $i=1, \... ,L$ are the surface coefficients, and $s_i$ are
 scaling factors introduced to ensure partition of unity of the resulting
