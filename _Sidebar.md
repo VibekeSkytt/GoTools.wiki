@@ -29,7 +29,7 @@
 * [[lrsplines2D|Module LRSplines2D]]
   * [[lrsplines2D examples|Module LRSplines2D Examples]]
 * [[lrsplines3D|Module LRSplines3D]]
-  * [[lrsplines3D examples|Module LRSplines23 Examples]]
+  * [[lrsplines3D examples|Module LRSplines3D Examples]]
 * [[parametrization|Module Parametrization]]
 * [[qualitymodule|Module QualityModule]]
 * [[topology|Module Topology]]
