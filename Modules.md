@@ -10,6 +10,7 @@ GoTools functionality is distributed across the following GoTools modules.
 * **[[intersections|Module Intersections]]**. An object oriented library for finding intersections of geometric objects like spline curves and surfaces. The library handles singular surfaces and singular and near singular intersections.
 * **[[isogeometric_model|Module IsogeometricModel]]**. Tools related to isogeometric analysis.
 * **[[lrsplines2D|Module LRSplines2D]]**. Classes and tools for locally refineable spline (LR-spline) surfaces.
+* **[[lrsplines3D|Module LRSplines3D]]**. Classes and tools for locally refineable spline (LR-spline) volumes.
 * **[[parametrization|Module Parametrization]]**. Compute reasonable parametrizations for discrete geometrical objects.
 * **[[qualitymodule|Module QualityModule]]**. A set of tools to check the quality of CAD models.
 * **[[topology|Module Topology]]**. Adjacency analysis for surface sets.
