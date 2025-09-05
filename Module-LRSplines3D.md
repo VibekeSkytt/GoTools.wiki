@@ -62,7 +62,7 @@ As for LR spline surfaces it is required that a new mesh rectangle
 splits the support of at least one B-spline. The refinement procedure is
 similar to the surface case.
 
-##  `Classes involved in representing an LR spline surface`
+##  `Classes involved in representing an LR spline volume`
 
 The core of lrsplines3D revolves around the LRSplineVolume class, which
 combines an underlying Mesh3D with a set of LRBSpline3D basis functions.
