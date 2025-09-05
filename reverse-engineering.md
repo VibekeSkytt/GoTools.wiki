@@ -1,6 +1,6 @@
-#Reverse engineering, from triangulated point cloud to CAD model.
+# Reverse engineering, from triangulated point cloud to CAD model.
 
-The defined workflow constitues an early prototype for reverse
+The defined workflow constitutes an early prototype for reverse
 engineering.
 
 The functionality is expected to be applied to mechanical objects. The
@@ -126,7 +126,7 @@ below, pink colour indicates that the area around a point is classified
 as flat, green and orange points have Gauss curvature close to zero
 while the remaining colours indicate some curvature.
 
-    [[images/Tarn_classify.gif]]
+   [[images/Tarn_classify.gif]]
 _Vertices coloured according to curvature properties_
 
 Next, the approximation tolerance is set by the call
@@ -147,7 +147,7 @@ feasible. Each group is stored in an instance of
 below, the individual groups of some size are given separate colours.
 Very small groups are shown in black.
 
-    [[images/Tarn_segment.gif]]
+   [[images/Tarn_segment.gif]]
 _Segmented point cloud_
 
 The first surface creation is performed in RevEng::initialSurfaces.
@@ -166,7 +166,7 @@ are owned by the RevEng entity, but each surface is linked to the
 associated RevEngRegion. The result of the first surface creation for
 our test case is shown in the image below.
 
-    [[images/Tarn_initsurf.gif]]
+   [[images/Tarn_initsurf.gif]]
 _The first surfaces, associationed points and main regions_
 
 The model is still incomplete. Some, even major, surfaces are missing.
@@ -190,7 +190,7 @@ still missing and that the edges don\'t join up. The main cylindrical
 surface and the middle plane meets in five different edges. One is split
 at the seam of the cylinder.
 
-    [[images/Tarn_edges1.gif]]
+   [[images/Tarn_edges1.gif]]
 _The first edges and associationed points_
 
 The first sequence of point 4 to 6 in the process overview is completed.
@@ -207,7 +207,7 @@ into adjacent ones when possible. The figure below shows the 16 surfaces
 identified in the example model and the regions associated to these
 surfaces.
 
-    [[images/Tarn_surfaces2.gif]]
+   [[images/Tarn_surfaces2.gif]]
 _Updated surface structure and associated regions_
 
 RevEng::adaptToMainAxis updates the axis information obtained by
@@ -237,7 +237,7 @@ below, first all surfaces including blends, then the large cylinder is
 removed for better visibility of the blend surfaces and finally a detail
 is emphasized.
 
-    [[images/Tarn_blend1.gif]]
+   [[images/Tarn_blend1.gif]]
 _Surfaces with edge blends_
 
 RevEng::manageBlends2 bounds the blend surfaces in the blend direction
@@ -255,7 +255,7 @@ regions. The figure below shows, in the first picture, all surfaces
 including blends and corner blends. In the following pictures some
 surfaces are removed for visibility.
 
-    [[images/Tarn_blend2.gif]]
+   [[images/Tarn_blend2.gif]]
 _Surfaces with edge and corner blends_
 
 RevEng::trimSurfaces arranges the identified trimming curves for each
@@ -271,11 +271,10 @@ parameter curves before and after this modification are shown in the
 middle two pictures. To the right, the final trimmed surface and the
 modified trimming curves in geometry space are shown.
 
-   [[images/Tarn_trim1.gif]]
+  [[images/Tarn_trim1.gif]]
 _Trimming of cylinder surface_
 
-   [[images/Tarn_trim2.gif]]
-
+  [[images/Tarn_trim2.gif]]
 _Trimming of plane_
 
 The trimming of the middle planar surface is shown in the figure above.
@@ -287,7 +286,7 @@ surface inside the model is not found. The shape of this trimming curve
 is inferior to the ones found by the intersect and blend procedure and
 in newer versions it is dismissed during the trimming operation.
 
-   [[images/Tarn_surface_collection.gif]]
+  [[images/Tarn_surface_collection.gif]]
 _All trimmed surfaces_
 
 The final surface collection is shown in the image above.
@@ -297,7 +296,7 @@ performed using functionality in
 Topology`. The final model can be exported in a
 `g22-file`.
 
-# []{#re_sec4 .anchor} Workflow summary - implementation
+# `Workflow summary - implementation`
 
 The workflow described above is implemented through a number of calls to
 functions in the reverse engineering workflow RevEng. The function calls
@@ -387,7 +386,7 @@ points. writeEdgeStage writes all RevEngEdges and point groups
 associated to expected blend surfaces. The debug information can be
 visualized in `GoTools Viewlib`.
 
-# []{#re_sec5 .anchor} Data structure
+# `Data structure`
 
 The reverse engineering functionality is integrated in GoTools. The main
 engine is `RevEng` where the workflow is
@@ -395,13 +394,8 @@ run. RevEng is also the owner of the data points, structures where data
 points are organized and computed surfaces and edges. An overview is
 given in the figure below.
 
-::: image
-![](datastructure.png){width="600px"}
-
-::: caption
-Data structure
-:::
-:::
+   [[images/datastructure.gif]]
+_Data structure_
 
 The triangulation is represented by an
 `ftPointSet` stored in RevEng.
