@@ -10,7 +10,7 @@ on:
 -   SISL library
 
 Example programs corresponding to this module are listed in
-[[lrsplines3D examples|lrsplines3D examples]]
+[[LRsplines3D examples|Module LRsplines3D examples]]
 
 # `LR spline volumes`
 
