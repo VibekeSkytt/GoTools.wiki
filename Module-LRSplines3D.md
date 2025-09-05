@@ -1,23 +1,3 @@
-::: {#top}
-::: {#titlearea}
-+-----------------------------------------------------------------------+
-| ::: {#projectname}                                                    |
-| GoTools[ 4.3.0]{#projectnumber}                                       |
-| :::                                                                   |
-+-----------------------------------------------------------------------+
-:::
-
-::: {#main-nav}
-:::
-:::
-
-<div>
-
-::: header
-::: headertitle
-::: title
-GoTools LRsplines3D
-:::
 This module contains classes and tools for working with LR spline
 volumes.
 
