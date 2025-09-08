@@ -24,6 +24,7 @@
   * [[compositemodel examples|Module CompositeModel Examples]]
 * [[implicitization|Module Implicitization]]
 * [[igeslib|Module IGESlib]]
+ * [[igeslib examples|Module igeslib Examples]]
 * [[intersections|Module Intersections]]
 * [[isogeometric_model|Module IsogeometricModel]]
 * [[lrsplines2D|Module LRSplines2D]]
@@ -38,7 +39,6 @@
 * [[trivariatemodel|Module TrivariateModel]]
   * [[trivariatemodel examples|Module TrivariateModel Examples]]
 * [[viewlib|Module ViewLib]]
- * [[viewlib examples|Module viewlib Examples]]
 
 **Dependencies**
   * [[SISL|The SINTEF Spline Library]]
