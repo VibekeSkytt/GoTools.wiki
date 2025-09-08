@@ -10,7 +10,7 @@ on:
 -   SISL library
 
 Example programs corresponding to this module are listed in
-[[lrsplines3D examples|lrsplines3D examples]]
+[[LRsplines3D examples|Module LRsplines3D examples]]
 
 # `LR spline volumes`
 
@@ -35,8 +35,7 @@ starting from a tensor-product mesh. LR spline volume are
 algorithmically defined throughout the refinement process of the mesh.
 An LR spline volume is defined as
 
-\\\[ F(u,v,w) = \\sum \_{i=1}\^L P_i s_i R\_{i, p_1, p_2, p_3} (u,v,w)
-\\\]
+$$ F(u,v,w) = \sum_{i=1}^L P_i s_i R_{i, p_1, p_2, p_3} (u,v,w) $$
 
 where $P_i, i=1, \... ,L$ are the surface coefficients, and $s_i$ are
 scaling factors introduced to ensure partition of unity of the resulting
@@ -47,9 +46,7 @@ domain in the $u$, $v$ and $w$ directions respectively.
 
 ![](images/vol_mesh.png)
 
--LR-mesh corresponding to volume. The mesh is shown before and after
-insertion of one mesh rectangle in the second parameter direction. The
-mesh is visualized by the mid point and corner curves of the elements-
+-LR-mesh corresponding to volume. The mesh is shown before and after insertion of one mesh rectangle in the second parameter direction. The mesh is visualized by the mid point and corner curves of the elements-
 
 A trivariate mesh corresponding to an LR volume of degree two is shown
 in the figure above. The first picture shows the mesh of a
