@@ -5,6 +5,10 @@ This program demonstrates definition of an LR spline volume from a
 tensor-product spline volume and how to refine this volume with
 specified mesh rectangles.
 
+# Example `investigate_LRSplineVolume.C`
+This program demonstrates  a set of enquire functionalities for an 
+LR spline volume.
+
 # Example `investigate_Element3D.C`
 This program reads an LR spline volume from file. It iterates trough all
 elements in the volume and demonstrate available enquiries.
