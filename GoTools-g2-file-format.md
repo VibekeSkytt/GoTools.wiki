@@ -189,7 +189,9 @@ The object body of a `SplineSurface` takes the following format:
 - the knot vector in the second parameter direction
 - the surface coefficients
 
-The surface coefficients are provided in a sequence, row-wise and from top to bottom in the [[reflected lexicographic order]], 
+The surface coefficients are provided in a sequence, row-wise, starting from
+the coefficient corresponding to the lower left corner of the parameter domain
+and ending with the coefficient corresponding to the upper right corner.
 
 $$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
 $$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
@@ -649,9 +651,6 @@ The following is an example of a line cloud with 3 lines:
 1 1 0  1 1 1
 ```
 
-### GoTriangleSets
-### RectGrid
-
 ### SplineVolume
 The `SplineVolume` entity is placed in the module `trivariate`, and its object body takes the following format:
 - dimension of the geometry space, whether or not the volume is rational: 1=rational, 0=non-rational
@@ -663,7 +662,7 @@ The `SplineVolume` entity is placed in the module `trivariate`, and its object b
 - the knot vector in the third parameter direction
 - the volume coefficients
 
-The volume coefficients are provided in a sequence as in the [[reflected lexicographic order]], i.e.,
+The volume coefficients are provided in a sequence similar to the case for the spline surface, i.e.,
 $$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}),$$
 $$ ...,$$
 $$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),$$
