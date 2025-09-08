@@ -6,7 +6,6 @@
 * [[Highlights]]
 
 **Miscellaneous**
-* [[Namespaces]]
 * [[GoTools g2 file format]]
 * [[GoTools g22 file format]]
 * [[External resources]]
