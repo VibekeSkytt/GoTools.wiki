@@ -24,7 +24,7 @@
   * [[compositemodel examples|Module CompositeModel Examples]]
 * [[implicitization|Module Implicitization]]
 * [[igeslib|Module IGESlib]]
- * [[igeslib examples|Module igeslib Examples]]
+  * [[igeslib examples|Module igeslib Examples]]
 * [[intersections|Module Intersections]]
 * [[isogeometric_model|Module IsogeometricModel]]
 * [[lrsplines2D|Module LRSplines2D]]
