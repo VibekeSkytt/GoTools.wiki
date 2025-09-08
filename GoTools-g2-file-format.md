@@ -668,6 +668,7 @@ $$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}), ..
 $$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),...,...,$$
 $$(x_{1,1,p}, y_{1,1,p}, z_{1,1,p}),  ..., (x_{n,1,p}, y_{n,1,p}, z_{n,1,p}), ...,$$
 $$(x_{1,m,p}, y_{1,m,p}, z_{1,m,p}),  ..., (x_{n,m,p}, y_{n,m,p}, z_{n,m,p}).$$
+
 Here $n$ is the number of coefficients in the first parameter direction, $m$ is the number of coefficients in the second parameter direction, and $p$ is the number of coefficients in the third parameter direction.
 
 As for spline curves and spline surfaces, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
