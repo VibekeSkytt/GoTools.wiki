@@ -163,8 +163,22 @@ We define a bounded line from the point (0,0,0) to (1,0,0), where the position i
 Here 120 denotes the entity number for a line and the dimension of the geometry space is 3.
 
 ### Hyperbola
+The `Hyperbola` is represented parametrically with sinh and cosh and has the storage format:
+* Spatial dimension
+* The factor corresponding to cosh
+* The factor corresponding to sinh
+* Centre
+* Plane normal (only relevant for spatial dimension equal to three)
+* First semi axis
+
 
 ### Parabola
+The `Parabola` has the storage format:
+* Spatial dimension
+* Focal distance
+* Centre
+* Plane normal (only relevant for spatial dimension equal to three)
+* First semi axis
 
 ### SplineSurface
 The object body of a `SplineSurface` takes the following format:
@@ -756,3 +770,5 @@ The storage format for an `LR spline volume` broadly follows that of an LR splin
 - GoHybridMesh
 - ParamTriang
 - GoVrmlGeometry
+- GoTriangleSets
+- RectGrid
