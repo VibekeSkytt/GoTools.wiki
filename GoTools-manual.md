@@ -1,5 +1,5 @@
 The complete doxygen generated documentation of the GoTools libraries can be found here:
-* [[Doxygen reference manual pdf|manuals/manual_gotools-core.pdf]]
+* [[Doxygen reference manual gotools-core pdf|manuals/manual_gotools-core.pdf]]
 * [[Doxygen reference manual topology pdf|manuals/manual_topology.pdf]]
 * [[Doxygen reference manual compositemodel pdf|manuals/manual_compositemodel.pdf]]
 * [[Doxygen reference manual trivariate pdf|manuals/manual_trivariate.pdf]]
