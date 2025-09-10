@@ -12,3 +12,4 @@ The complete doxygen generated documentation of the GoTools libraries can be fou
 * [[Doxygen reference manual intersections pdf|manuals/manual_intersections.pdf]]
 * [[Doxygen reference manual qualitymodule pdf|manuals/manual_qualitymodule.pdf]]
 * [[Doxygen reference manual isogeometric_model pdf|manuals/manual_isogeometric_model.pdf]]
+* [[Doxygen reference manual viewlib pdf|manuals/manual_viewlib.pdf]]
